@@ -4,7 +4,7 @@ A browser-based self-assessment tool that operationalises the six-pillar AI-GCLM
 framework for construction leadership. No install, no build step, no data leaves the
 browser.
 
-**[Open the tool →](https://mrahamangm-droid.github.io/aigclm-readiness/)**
+**[Open the tool →](https://mh-rahaman-dev.github.io/aigclm-readiness/)**
 
 ## Overview
 
